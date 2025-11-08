@@ -1,0 +1,19 @@
+/* Estilo Gamer Neon – Paleta Alternativa */
+#estado {
+  transition: opacity .25s ease, color .25s ease, text-shadow .25s ease;
+}
+
+#estado.cargando {
+  color: #8a2be2; /* Violeta eléctrico */
+  text-shadow: 0 0 10px #8a2be2, 0 0 25px #8a2be2;
+}
+
+#estado.error {
+  color: #ff2e97; /* Rosa fucsia neón */
+  text-shadow: 0 0 10px #ff2e97, 0 0 25px #ff2e97;
+}
+
+#estado.ok {
+  color: #3cf9ff; /* Azul neón futurista */
+  text-shadow: 0 0 10px #3cf9ff, 0 0 25px #3cf9ff;
+}
